@@ -1,0 +1,25 @@
+<!doctype html><html lang="pt-PT"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AVAC — Casa dos Cortiços</title><link rel="stylesheet" href="../../assets/estilo.css">
+<main>
+<p><a href="../../index.html">← Todos os projetos</a></p>
+<h1>AVAC</h1>
+<p class="nota">Pavimento radiante (variante), VMC e bomba de calor. Documentos de trabalho: confirmar sempre a versão antes de executar.</p>
+<div class="barra"><span class="nota">Vista:</span><button data-vista="iso">3D</button><button data-vista="frente">Frente</button><button data-vista="lado">Lado</button><button data-vista="cima">Topo</button><button data-zoom="in" aria-label="Aproximar">+</button><button data-zoom="out" aria-label="Afastar">−</button><button data-repor>Repor</button><label class="nota"><input type="checkbox" data-casa checked> Casa transparente</label></div>
+<div class="barra nota"><label>Cortar de nascente <input type="range" data-corte="0" min="0" max="100" value="100"></label><label>de norte <input type="range" data-corte="1" min="0" max="100" value="100"></label><label>de cima <input type="range" data-corte="2" min="0" max="100" value="100"></label></div>
+<div id="palco"><canvas data-el="0.6" aria-label="Modelo 3D"></canvas><div id="ficha">Tocar numa peça para ver o que é.</div></div>
+<p class="nota">Arrastar: rodar. Roda do rato ou dois dedos: zoom. Botão direito, Shift ou dois dedos a arrastar: deslocar. Pontos laranja: peças pequenas, visíveis através das paredes.</p>
+<details><summary>Camadas</summary><div id="camadas"></div></details>
+<h2>Folhas e pormenores (8)</h2>
+<div class="grelha">
+<a class="carta" href="folhas/BC01-BC-01-Baxi-8-MR-implantacao-e-coordenacao-BIM.png" data-folha="folhas/BC01-BC-01-Baxi-8-MR-implantacao-e-coordenacao-BIM.png"><img loading="lazy" src="folhas/BC01-BC-01-Baxi-8-MR-implantacao-e-coordenacao-BIM.png" alt="BC01 BC-01 Baxi 8 MR — implantação e coordenação BIM"><b>BC01 BC-01 Baxi 8 MR — implantação e coordenação BIM</b></a>
+<a class="carta" href="folhas/PR00-Notas-legislacao-e-legenda.png" data-folha="folhas/PR00-Notas-legislacao-e-legenda.png"><img loading="lazy" src="folhas/PR00-Notas-legislacao-e-legenda.png" alt="PR00 Notas, legislação e legenda"><b>PR00 Notas, legislação e legenda</b></a>
+<a class="carta" href="folhas/PR01-Planta-de-circuitos.png" data-folha="folhas/PR01-Planta-de-circuitos.png"><img loading="lazy" src="folhas/PR01-Planta-de-circuitos.png" alt="PR01 Planta de circuitos"><b>PR01 Planta de circuitos</b></a>
+<a class="carta" href="folhas/PR02-Coletores-esquema-e-pormenor.png" data-folha="folhas/PR02-Coletores-esquema-e-pormenor.png"><img loading="lazy" src="folhas/PR02-Coletores-esquema-e-pormenor.png" alt="PR02 Coletores, esquema e pormenor"><b>PR02 Coletores, esquema e pormenor</b></a>
+<a class="carta" href="folhas/PR03-Quadros-de-cargas-e-circuitos.png" data-folha="folhas/PR03-Quadros-de-cargas-e-circuitos.png"><img loading="lazy" src="folhas/PR03-Quadros-de-cargas-e-circuitos.png" alt="PR03 Quadros de cargas e circuitos"><b>PR03 Quadros de cargas e circuitos</b></a>
+<a class="carta" href="folhas/VMC01-VMC-planta-geral-de-insuflacao-e-extracao.png" data-folha="folhas/VMC01-VMC-planta-geral-de-insuflacao-e-extracao.png"><img loading="lazy" src="folhas/VMC01-VMC-planta-geral-de-insuflacao-e-extracao.png" alt="VMC01 VMC - planta geral de insuflação e extração"><b>VMC01 VMC - planta geral de insuflação e extração</b></a>
+<a class="carta" href="folhas/VMC02-VMC-implantacao-na-casa-das-maquinas.png" data-folha="folhas/VMC02-VMC-implantacao-na-casa-das-maquinas.png"><img loading="lazy" src="folhas/VMC02-VMC-implantacao-na-casa-das-maquinas.png" alt="VMC02 VMC - implantação na casa das máquinas"><b>VMC02 VMC - implantação na casa das máquinas</b></a>
+<a class="carta" href="folhas/VMC03-VMC-mapa-BIM-e-coordenacao-energetica.png" data-folha="folhas/VMC03-VMC-mapa-BIM-e-coordenacao-energetica.png"><img loading="lazy" src="folhas/VMC03-VMC-mapa-BIM-e-coordenacao-energetica.png" alt="VMC03 VMC - mapa BIM e coordenação energética"><b>VMC03 VMC - mapa BIM e coordenação energética</b></a>
+</div>
+</main>
+<script src="../arquitetura/contexto.js"></script><script src="modelo.js"></script><script src="../../assets/visor.js"></script><script src="../../assets/folhas.js"></script>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html><html lang="pt-PT"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arquitetura — Casa dos Cortiços</title><link rel="stylesheet" href="../../assets/estilo.css">
+<main>
+<p><a href="../../index.html">← Todos os projetos</a></p>
+<h1>Arquitetura</h1>
+<p class="nota">Plantas, cortes, alçados e acessibilidades. Documentos de trabalho: confirmar sempre a versão antes de executar.</p>
+<div class="barra"><span class="nota">Vista:</span><button data-vista="iso">3D</button><button data-vista="frente">Frente</button><button data-vista="lado">Lado</button><button data-vista="cima">Topo</button><button data-zoom="in" aria-label="Aproximar">+</button><button data-zoom="out" aria-label="Afastar">−</button><button data-repor>Repor</button></div>
+<div class="barra nota"><label>Cortar de nascente <input type="range" data-corte="0" min="0" max="100" value="100"></label><label>de norte <input type="range" data-corte="1" min="0" max="100" value="100"></label><label>de cima <input type="range" data-corte="2" min="0" max="100" value="100"></label></div>
+<div id="palco"><canvas data-el="0.6" aria-label="Modelo 3D"></canvas><div id="ficha">Tocar numa peça para ver o que é.</div></div>
+<p class="nota">Arrastar: rodar. Roda do rato ou dois dedos: zoom. Botão direito, Shift ou dois dedos a arrastar: deslocar.</p>
+<details><summary>Camadas</summary><div id="camadas"></div></details>
+<h2>Folhas e pormenores (7)</h2>
+<div class="grelha">
+<a class="carta" href="folhas/02-Piso-Terreo-0-00.png" data-folha="folhas/02-Piso-Terreo-0-00.png"><img loading="lazy" src="folhas/02-Piso-Terreo-0-00.png" alt="02 Piso Térreo (0.00)"><b>02 Piso Térreo (0.00)</b></a>
+<a class="carta" href="folhas/03-Piso-Intermedio-3-00.png" data-folha="folhas/03-Piso-Intermedio-3-00.png"><img loading="lazy" src="folhas/03-Piso-Intermedio-3-00.png" alt="03 Piso Intermédio (+3.00)"><b>03 Piso Intermédio (+3.00)</b></a>
+<a class="carta" href="folhas/04-Cobertura.png" data-folha="folhas/04-Cobertura.png"><img loading="lazy" src="folhas/04-Cobertura.png" alt="04 Cobertura"><b>04 Cobertura</b></a>
+<a class="carta" href="folhas/05-Cortes.png" data-folha="folhas/05-Cortes.png"><img loading="lazy" src="folhas/05-Cortes.png" alt="05 Cortes"><b>05 Cortes</b></a>
+<a class="carta" href="folhas/06-Alcados.png" data-folha="folhas/06-Alcados.png"><img loading="lazy" src="folhas/06-Alcados.png" alt="06 Alçados"><b>06 Alçados</b></a>
+<a class="carta" href="folhas/08-1-Plano-de-Acessibilidades-zonas-de-manobra-1-50.png" data-folha="folhas/08-1-Plano-de-Acessibilidades-zonas-de-manobra-1-50.png"><img loading="lazy" src="folhas/08-1-Plano-de-Acessibilidades-zonas-de-manobra-1-50.png" alt="08.1 Plano de Acessibilidades - zonas de manobra 1:50"><b>08.1 Plano de Acessibilidades - zonas de manobra 1:50</b></a>
+<a class="carta" href="folhas/09-Muro-tecnico.png" data-folha="folhas/09-Muro-tecnico.png"><img loading="lazy" src="folhas/09-Muro-tecnico.png" alt="09 Muro técnico"><b>09 Muro técnico</b></a>
+</div>
+</main>
+<script src="modelo.js"></script><script src="../../assets/visor.js"></script><script src="../../assets/folhas.js"></script>
+</html>
